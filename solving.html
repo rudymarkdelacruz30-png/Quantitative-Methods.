@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Simplex Solver | Solver</title>
+		<link rel="stylesheet" href="css/style.css">
+		<link rel="stylesheet" href="css/solving.css">
+		<link rel="stylesheet" href="css/responsive.css">
+		<link rel="stylesheet" href="css/optitheme.css">
+	</head>
+	<body>
+		<header class="site-header">
+			<a class="brand" href="index.html">
+				<span class="brand-mark">S</span>
+				<span>Simplex<span class="brand-light">Solver</span></span>
+			</a>
+			<button class="menu-toggle" aria-label="Toggle menu">☰</button>
+			<nav class="main-nav">
+				<a href="index.html">Home</a>
+				<a class="active" href="solving.html">Solver</a>
+				<a href="reviewer.html">Learn &amp; Practice</a>
+				<a href="about.html">About Our Team</a>
+				
+			</nav>
+		</header>
+
+		<main class="page-wrap">
+			<div class="page-heading">
+				<span class="eyebrow">LINEAR PROGRAMMING</span>
+				<h1>Simplex Solver</h1>
+				<p>Define your objective function and constraints. Variables are assumed to be non-negative.</p>
+			</div>
+
+			<section class="solver-layout">
+				<form id="solverForm" class="panel solver-form">
+					<div class="panel-title">
+						<div>
+							<span class="step-label">STEP 01</span>
+							<h2>Problem setup</h2>
+						</div>
+						<button type="button" id="loadExample" class="text-button">Load example</button>
+					</div>
+
+					<div class="max-only-label">MAXIMIZATION PROBLEM</div>
+
+					<label class="field-label">Objective function</label>
+					<div class="objective-input-row"><span class="math-prefix">Max Z =</span><input id="objectiveCoeffs" class="wide-coeff-input" value="3, 5" aria-label="Objective coefficients" required></div>
+					<small class="hint">Enter coefficients separated by commas. Example: 3, 5, 2 represents 3X1 + 5X2 + 2X3. Use fractions such as 1/2 if needed.</small>
+
+					<div class="constraints-heading">
+						<label class="field-label">Constraints</label>
+						<button type="button" id="addConstraint" class="small-button">＋ Add constraint</button>
+					</div>
+					<div id="constraintsList"></div>
+					<small class="hint">Enter constraint coefficients in the same order as the objective function (X1, X2, X3...). Use commas between values.</small>
+
+					<div class="form-actions">
+						<button type="reset" class="btn btn-secondary" id="resetForm">Clear</button>
+						<button type="submit" class="btn btn-primary">Solve problem <span>→</span></button>
+					</div>
+				</form>
+
+				<section class="panel results-panel">
+					<div class="panel-title">
+						<div>
+							<span class="step-label">STEP 02</span>
+							<h2>Solution</h2>
+						</div>
+						<span class="result-state" id="resultState">Awaiting input</span>
+					</div>
+					<div id="results" class="results-content">
+						<div class="empty-state">
+							<div class="empty-icon">∑</div>
+							<h3>Your solution will appear here</h3>
+							<p>Complete the maximization problem and select <b>Solve problem</b> to view every tableau and pivot operation.</p>
+						</div>
+					</div>
+				</section>
+			</section>
+		</main>
+
+		<footer class="site-footer">
+			<span>© <span data-year></span> Simplex Solver</span>
+			<span>Check your model before using the result.</span>
+		</footer>
+
+		
+		<script src="js/navigation.js"></script>
+		<script src="js/solver/validation.js"></script>
+		<script src="js/solver/simplex.js"></script>
+		<script src="js/solver/maximization.js"></script>
+		
+		<script src="js/solver/results.js"></script>
+		<script src="js/app.js"></script>
+	</body>
+</html>

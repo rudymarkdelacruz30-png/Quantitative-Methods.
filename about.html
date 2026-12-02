@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OptiMath | About Our Team</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/optitheme.css">
+  <style>
+    .team-wrap { width: min(1080px, 90%); margin: 54px auto 78px; }
+    .team-heading { text-align: center; margin-bottom: 34px; }
+    .team-heading h1 { font-size: clamp(32px, 5vw, 46px); line-height: 1.13; letter-spacing: -1.7px; margin: 9px 0 12px; }
+    .team-heading p { color: var(--muted); margin: 0 auto; max-width: 650px; }
+    .team-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 24px; align-items: stretch; }
+    .team-card { min-width: 0; display: flex; flex-direction: column; align-items: center; text-align: center; background: var(--surface); border: 1px solid var(--line); border-radius: 22px; padding: 26px; box-shadow: var(--shadow); }
+    .team-photo { width: min(100%, 250px); aspect-ratio: 1 / 1; height: auto; object-fit: cover; object-position: center 32%; border-radius: 16px; display: block; background: #fff; margin: 0 auto 22px; }
+    .team-info { width: 100%; }
+    .team-info .eyebrow { display: inline-block; margin-bottom: 8px; }
+    .team-info h2 { font-size: clamp(22px, 3vw, 28px); letter-spacing: -.7px; line-height: 1.2; margin: 0 0 8px; }
+    .team-location { color: var(--muted); font-size: 14px; margin: 0 0 20px; }
+    .team-quote { border-top: 1px solid var(--line); padding: 18px 0 0; margin: 0; font-size: 17px; line-height: 1.55; font-weight: 650; letter-spacing: -.2px; }
+    .team-note { color: var(--muted); font-size: 13px; margin-top: 20px; }
+    @media (max-width: 700px) { .team-wrap { margin: 38px auto 55px; } .team-card { padding: 22px; } }
+  </style>
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html"><span class="brand-mark">O</span><span>OptiMath<span class="brand-light"> / SIMPLEX HUB</span></span></a>
+  <button class="menu-toggle" type="button" aria-label="Toggle menu">☰</button>
+  <nav class="main-nav" aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a href="solving.html">Calculator</a>
+    <a href="reviewer.html">Learn &amp; Practice</a>
+    <a class="active" href="about.html" aria-current="page">About Our Team</a>
+  </nav>
+</header>
+<main class="team-wrap">
+  <div class="team-heading">
+    <span class="eyebrow">THE PEOPLE BEHIND OPTIMATH</span>
+    <h1>About Our Team</h1>
+    <p>Meet the people behind this Simplex Solver project.</p>
+  </div>
+  <section class="team-grid" aria-label="Team members">
+    <article class="team-card">
+      <img class="team-photo" src="assets/mark.png" alt="Rudy Mark D. Dela Cruz">
+      <div class="team-info">
+        <span class="eyebrow">TEAM MEMBER</span>
+        <h2>Rudy Mark D. Dela Cruz</h2>
+        <p class="team-location">⌖ UEP Zone I</p>
+        <blockquote class="team-quote">“Building the future, one line of code at a time.”</blockquote>
+      </div>
+    </article>
+    <article class="team-card">
+      <img class="team-photo" src="assets/shara-mae-ada.jpg" alt="Shara Mae F. Ada">
+      <div class="team-info">
+        <span class="eyebrow">TEAM MEMBER</span>
+        <h2>Shara Mae F. Ada</h2>
+        <p class="team-location">⌖ UEP Zone III, Catarman, Northern Samar</p>
+        <blockquote class="team-quote">“Debugging life, one problem at a time.”</blockquote>
+      </div>
+    </article>
+    <article class="team-card">
+      <img class="team-photo" src="assets/rai.jpeg" alt="Raiza Cascaño">
+      <div class="team-info">
+        <span class="eyebrow">TEAM MEMBER</span>
+        <h2>Raiza Cascaño</h2>
+        <p class="team-location">⌖ UEP Zone II, Catarman, Northern Samar</p>
+        <blockquote class="team-quote">“Talk is cheap. Show me the code”</blockquote>
+      </div>
+    </article>
+    <article class="team-card">
+      <img class="team-photo" src="assets/jummel.jpeg" alt="Jumel G. Capawing">
+      <div class="team-info">
+        <span class="eyebrow">TEAM MEMBER</span>
+        <h2>Capawing, Jumel G.</h2>
+        <p class="team-location">⌖ Brgy. Dalakit, Catarman, Northern Samar</p>
+        <blockquote class="team-quote">“Code is like humor. When you have to explain it, it's bad”</blockquote>
+      </div>
+    </article>
+    <article class="team-card">
+      <img class="team-photo" src="assets/ivan.jpeg" alt="Ivan Rick L. De Silva">
+      <div class="team-info">
+        <span class="eyebrow">TEAM MEMBER</span>
+        <h2>Ivan Rick L. De Silva</h2>
+        <p class="team-location">⌖ UEP Zone II, Catarman, Northern Samar</p>
+        <blockquote class="team-quote">“Ctrl + Z can't undo life.”</blockquote>
+      </div>
+    </article>
+    <article class="team-card">
+      <img class="team-photo" src="assets/vane.jpeg" alt="Vanessa Jean E. Capoquian">
+      <div class="team-info">
+        <span class="eyebrow">TEAM MEMBER</span>
+        <h2>Vanessa Jean E. Capoquian</h2>
+        <p class="team-location">⌖ UEP Zone I, Catarman, Northern Samar</p>
+        <blockquote class="team-quote">“Coding is not about knowing everything; it’s about learning how to solve what you don’t know.”</blockquote>
+      </div>
+    </article>
+    <article class="team-card">
+      <img class="team-photo" src="assets/klits.jpeg" alt="Klitz S. Anaviso">
+      <div class="team-info">
+        <span class="eyebrow">TEAM MEMBER</span>
+        <h2>Klitz S. Anaviso</h2>
+        <p class="team-location">⌖ UEP Zone III, Catarman, Northern Samar</p>
+        <blockquote class="team-quote">“Don't worry if it doesn't work right. If everything did, you'd be out of a job.”</blockquote>
+      </div>
+    </article>
+  </section>
+</main>
+<footer class="site-footer">
+  <span>© <span data-year></span> OptiMath Simplex Hub</span>
+  <span>A learning tool for Linear Programming</span>
+</footer>
+<script src="js/navigation.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
